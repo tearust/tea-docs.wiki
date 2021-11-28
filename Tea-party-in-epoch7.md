@@ -10,3 +10,8 @@ The model would be how much T to make a message to stay how long
 
 # Always show the [[Help Desk]] and [[Inbox table]]
 Those are system tapp.
+
+# New tip rule
+
+There is no free tip for every message. The sender need to pay for any messages.
+But we still have a subsidy for the owner of the app. If the this tapp makes x T revenue, the sudo will pay the same amount x T as tip. This rule only works at the beginning.
