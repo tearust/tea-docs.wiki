@@ -22,5 +22,5 @@ Although sender need to pay to send message to receiver. In most cases, if the r
 
 If the receiver clicks "spam" or "block list". The cost will be slashed.
 
-An [[Inbox reservation account]] is needed to store the funds that are prepared to refund. 
+An [[Inbox Reserved Account]] is needed to store the funds that are prepared to refund. 
 
