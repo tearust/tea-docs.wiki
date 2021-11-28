@@ -1,0 +1,1 @@
+A layer two account that holds the push notification cost. This fund may be refunded is the receiver read the message without mark as spam. 
