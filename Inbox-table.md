@@ -15,7 +15,7 @@ a button to delete message
 ## Send group message
 
 ## Payment calculation
-After write a message (private or group), a message will tell the user how much he is supposed to pay. The B CML also query the user layer two balance. If not enough, this is also the best place to show the error asking them to top up. If the balance is enough, user agree with the cost. click send. the message is sent. see [[Push notification design]].
+After write a message (private or group), a message will tell the user how much he is supposed to pay. The B CML also query the user layer two balance. If not enough, this is also the best place to show the error asking them to top up. If the balance is enough, user agree with the cost. click send. the message is sent. see [[Push notification design#payment-and-signature]].
 
 # Anti spam design
 Although sender need to pay to send message to receiver. In most cases, if the receiver read the message and did not click "spam" or "block list" button. The cost will be refunded to the sender.
