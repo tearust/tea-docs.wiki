@@ -22,7 +22,7 @@ When there is notification. The wallet shows a badge (with a number) on the user
 
 If user ignore the notification, it will keep there until any notification expires 
 
-If user click the badge, it goes to the Tea Party - Inbox table.
+If user click the badge, it goes to the Tea Party - [[Inbox table]].
 
-## Inbox table  
-Inbox table is a special Tea Party table. it is a [[system tapp]]. Another system tapp is Help Desk.
+
+
