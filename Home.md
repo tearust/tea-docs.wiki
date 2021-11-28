@@ -1,2 +1,2 @@
-[[Push notification design]]
-[[Tea party in epoch7]]
+- [[Push notification design]]
+- [[Tea party in epoch7]]
