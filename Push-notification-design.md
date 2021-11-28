@@ -38,10 +38,11 @@ Sender can extend the notification in the sending app UI
 
 ## Sending message to others using Inbox
 
-Private messages can be sent using Inbox to any address.
+Private messages can be sent using [[Inbox table]] app to any address.
 
 Sender can send to a single address or a group. The cost is calculated based on the total of all receivers threshold.
 
+More detail please read [[Inbox table]]
 # Tech design
 ## Layer one storage
 The notifications are stored in layer one. Only one special account [[Push notification account]] can sign txn to store or delete.
