@@ -17,7 +17,7 @@ After every message there are buttons:
 Reply a message, also ask the inbox to refund the remaining deposit. because this is not a spam.
 A new message compose UI shows up. The reply address is filled up automatically.
 
-If this received message has a "[[reply paid]]" mark on it, the reply is free of charge for the replied, because the original sender has paid for the reply. Otherwise, the replied need to pay as if this is a new message.
+If this received message has a "[[paid reply]]" mark on it, the reply is free of charge for the replied, because the original sender has paid for the reply. Otherwise, the replied need to pay as if this is a new message.
 
 
 ## Delete
