@@ -56,7 +56,7 @@ Click the badge to cause the browser to load a new tab to load a standard [[Inbo
 ## Payment and signature
 This is a layer two payment. Not a layer one txn. Sender needs to have enough balance in layer two account.
 
-When sending, Tpty calculate the total cost by adding up the threshold of all receivers. Showing the number to the sender. If sender agree, the B host will send a txn to A statemachine. During the txn execution in A actor, the cost will be transfer from the sender to the [[Inbox Reserved Account]]. If the payment is pass through, the A actor will sign the layer one transaction to add a push notification storage using the [[Push notification account]] private keys.
+When sending, Tpty calculate the total cost by adding up the threshold of all receivers. Showing the number to the sender. If sender agree, the B host will send a txn to A statemachine. During the txn execution in A actor, the cost will be transfer from the sender to the [[Inbox Reserved Account]]. If the payment is pass through, the B will find the executed successful and sign the layer one transaction to add a push notification storage using the [[Push notification account]] private keys. Note: A cannot sign the layer one txn but the B can. B will need to query the system push notification account private key and nonce to sign the layer one tx.
 
 So the actual payment and sign layer one push notification is happened inside the A CML.
 
