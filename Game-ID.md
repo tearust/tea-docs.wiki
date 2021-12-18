@@ -1,0 +1,1 @@
+Each game has its own unique ID, which corresponds with a rule. Once a game ends, the ID and rule can no longer be used.
